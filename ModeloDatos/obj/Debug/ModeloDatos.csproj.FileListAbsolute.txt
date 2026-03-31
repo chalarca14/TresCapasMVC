@@ -1,0 +1,7 @@
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\obj\Debug\ModeloDatos.csproj.AssemblyReference.cache
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\obj\Debug\ModeloDatos.csproj.CoreCompileInputs.cache
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\bin\Debug\ModeloDatos.dll.config
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\bin\Debug\ModeloDatos.dll
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\bin\Debug\ModeloDatos.pdb
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\obj\Debug\ModeloDatos.dll
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\ModeloDatos\obj\Debug\ModeloDatos.pdb

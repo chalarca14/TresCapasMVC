@@ -1,0 +1,11 @@
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\bin\Debug\Negocio.dll.config
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\bin\Debug\Negocio.dll
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\bin\Debug\Negocio.pdb
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\bin\Debug\ModeloDatos.dll
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\bin\Debug\ModeloDatos.pdb
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\bin\Debug\ModeloDatos.dll.config
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\obj\Debug\Negocio.dll
+C:\Proyectos\SENA-ADSO\MiniProyecto\TresCapasmvc\Negocio\obj\Debug\Negocio.pdb
